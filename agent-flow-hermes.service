@@ -1,0 +1,16 @@
+[Unit]
+Description=AgentFlow relay — hermes workspace
+After=network.target
+
+[Service]
+Type=simple
+User=hermes
+WorkingDirectory=/home/hermes
+Environment=AGENT_FLOW_TELEMETRY=false
+Environment=HOST=0.0.0.0
+ExecStart=/usr/bin/npx agent-flow-app --port 3003 --no-open
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

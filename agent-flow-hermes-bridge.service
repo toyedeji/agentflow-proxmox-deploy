@@ -1,0 +1,14 @@
+[Unit]
+Description=AgentFlow socat bridge — hermes workspace (port 3004)
+After=agent-flow-hermes.service
+Requires=agent-flow-hermes.service
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/socat TCP-LISTEN:3004,bind=0.0.0.0,fork TCP:127.0.0.1:3003
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

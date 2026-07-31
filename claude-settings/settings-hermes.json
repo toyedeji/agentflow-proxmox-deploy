@@ -1,0 +1,10 @@
+{
+  "theme": "dark-daltonized",
+  "hooks": {
+    "PreToolUse": [{"hooks": [{"type": "command", "command": "node /home/hermes/.claude/agent-flow/hook.js", "timeout": 2}]}],
+    "PostToolUse": [{"hooks": [{"type": "command", "command": "node /home/hermes/.claude/agent-flow/hook.js", "timeout": 2}]}],
+    "PostToolUseFailure": [{"hooks": [{"type": "command", "command": "node /home/hermes/.claude/agent-flow/hook.js", "timeout": 2}]}],
+    "SubagentStop": [{"hooks": [{"type": "command", "command": "node /home/hermes/.claude/agent-flow/hook.js", "timeout": 2}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "node /home/hermes/.claude/agent-flow/hook.js", "timeout": 2}]}]
+  }
+}

@@ -1,0 +1,7 @@
+.env
+*.log
+node_modules/
+runs/
+*.json.bak
+__pycache__/
+*.pyc
